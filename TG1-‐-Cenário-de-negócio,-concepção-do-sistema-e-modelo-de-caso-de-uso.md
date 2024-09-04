@@ -29,3 +29,57 @@ O produto será um sistema web para gestão de pedidos de um carrinho de churras
 - **Segurança:** As informações dos clientes e as transações financeiras devem ser protegidas de forma adequada.
 - **Confiabilidade:** O sistema deve ser estável e disponível para uso quando necessário.
 - **Manutenibilidade:** O código do sistema deve ser bem estruturado e documentado, facilitando futuras modificações e atualizações.
+
+# Modelo de caso de uso
+
+## Identificação de Casos de Uso por Ator
+
+### **Ator: Cliente**
+
+- Realizar pedido
+- Visualizar cardápio
+- Realizar pagamento
+- Cancelar pedido
+- Acompanhar status do pedido
+
+### **Ator: Vendedor**
+
+- Cadastrar produtos
+- Visualizar pedidos
+- Alterar status do pedido
+- Gerar relatórios de vendas
+- Configurar sistema (preços, formas de pagamento)
+
+## Descrição Resumida dos Casos de Uso
+
+- **Realizar pedido:** O cliente seleciona os produtos desejados e finaliza o pedido.
+- **Visualizar cardápio:** O cliente consulta a lista de produtos disponíveis com seus respectivos preços.
+- **Realizar pagamento:** O cliente efetua o pagamento do pedido utilizando o gateway de pagamento integrado.
+- **Cancelar pedido:** O cliente pode cancelar o pedido antes que ele seja preparado.
+- **Acompanhar status do pedido:** O cliente pode verificar o status atual do seu pedido (em preparação, pronto para retirada, etc.).
+- **Cadastrar produtos:** O vendedor adiciona novos produtos ao cardápio do sistema.
+- **Visualizar pedidos:** O vendedor consulta a lista de pedidos realizados.
+- **Alterar status do pedido:** O vendedor atualiza o status do pedido conforme a sua preparação.
+- **Gerar relatórios de vendas:** O vendedor gera relatórios para analisar as vendas e o desempenho do negócio.
+- **Configurar sistema:** O vendedor configura os preços dos produtos, as formas de pagamento disponíveis e outras opções do sistema.
+
+## Caso de Uso Crítico: Realizar Pedido
+
+### **Descrição Completa:**
+
+**Ator:** Cliente
+**Pré-condição:** O cliente está visualizando o cardápio do sistema.**Fluxo principal:**
+
+1. O cliente seleciona os produtos desejados e adiciona-os ao carrinho.
+2. O sistema exibe o valor total do pedido.
+3. O cliente clica no botão "Finalizar pedido".
+4. O sistema redireciona o cliente para a página de pagamento.
+5. O cliente informa os dados do cartão de crédito ou escolhe a opção de pagamento por PIX.
+6. O sistema envia a solicitação de pagamento para o gateway de pagamento.
+7. O gateway de pagamento processa a transação e retorna uma confirmação de pagamento.
+8. O sistema registra o pedido e envia uma confirmação para o cliente.
+9. O sistema notifica o vendedor sobre o novo pedido.**Pós-condição:** O pedido é registrado no sistema e o pagamento é confirmado.**Exceções:**
+- **Produto indisponível:** O sistema informa ao cliente que o produto escolhido está indisponível e permite que ele escolha outro produto ou cancele o pedido.
+- **Erro de pagamento:** O sistema informa ao cliente que ocorreu um erro no processamento do pagamento e permite que ele tente novamente.
+
+## Diagrama de Caso de Uso UML
