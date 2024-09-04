@@ -68,7 +68,10 @@ O produto será um sistema web para gestão de pedidos de um carrinho de churras
 ### **Descrição Completa:**
 
 **Ator:** Cliente
-**Pré-condição:** O cliente está visualizando o cardápio do sistema.**Fluxo principal:**
+
+**Pré-condição:** O cliente está visualizando o cardápio do sistema.
+
+#### Fluxo principal:
 
 1. O cliente seleciona os produtos desejados e adiciona-os ao carrinho.
 2. O sistema exibe o valor total do pedido.
@@ -78,8 +81,14 @@ O produto será um sistema web para gestão de pedidos de um carrinho de churras
 6. O sistema envia a solicitação de pagamento para o gateway de pagamento.
 7. O gateway de pagamento processa a transação e retorna uma confirmação de pagamento.
 8. O sistema registra o pedido e envia uma confirmação para o cliente.
-9. O sistema notifica o vendedor sobre o novo pedido.**Pós-condição:** O pedido é registrado no sistema e o pagamento é confirmado.**Exceções:**
+9. O sistema notifica o vendedor sobre o novo pedido.
+
+**Pós-condição:** O pedido é registrado no sistema e o pagamento é confirmado.
+
+#### Exceções:
 - **Produto indisponível:** O sistema informa ao cliente que o produto escolhido está indisponível e permite que ele escolha outro produto ou cancele o pedido.
 - **Erro de pagamento:** O sistema informa ao cliente que ocorreu um erro no processamento do pagamento e permite que ele tente novamente.
 
 ## Diagrama de Caso de Uso UML
+
+<img width="804" alt="image" src="https://github.com/user-attachments/assets/b573ab17-b290-4cfc-bc49-83d255eaaae6">
