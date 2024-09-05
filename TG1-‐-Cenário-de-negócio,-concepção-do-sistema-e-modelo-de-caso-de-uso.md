@@ -94,5 +94,5 @@ O produto será um sistema web para gestão de pedidos de um carrinho de churras
 
 ## Diagrama de Caso de Uso UML
 
-![image](https://github.com/user-attachments/assets/bd0b9a90-cd09-4731-8385-03c82dfd960b)
+![image](https://github.com/user-attachments/assets/24c75caa-3b12-4946-881d-e01a8b58f718)
 
