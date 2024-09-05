@@ -36,6 +36,7 @@ O produto será um sistema web para gestão de pedidos de um carrinho de churras
 
 ### **Ator: Cliente**
 
+- Logar no sistema
 - Realizar pedido
 - Visualizar cardápio
 - Realizar pagamento
@@ -44,6 +45,7 @@ O produto será um sistema web para gestão de pedidos de um carrinho de churras
 
 ### **Ator: Vendedor**
 
+- Logar no sistema
 - Cadastrar produtos
 - Visualizar pedidos
 - Alterar status do pedido
@@ -52,6 +54,7 @@ O produto será um sistema web para gestão de pedidos de um carrinho de churras
 
 ## Descrição Resumida dos Casos de Uso
 
+- **Logar no sistema:** O usuário insere suas credenciais, o sistema as valida e permite o acesso ao ambiente.
 - **Realizar pedido:** O cliente seleciona os produtos desejados e finaliza o pedido.
 - **Visualizar cardápio:** O cliente consulta a lista de produtos disponíveis com seus respectivos preços.
 - **Realizar pagamento:** O cliente efetua o pagamento do pedido utilizando o gateway de pagamento integrado.
@@ -69,7 +72,7 @@ O produto será um sistema web para gestão de pedidos de um carrinho de churras
 
 **Ator:** Cliente
 
-**Pré-condição:** O cliente está visualizando o cardápio do sistema.
+**Pré-condição:** O cliente está logado no sistema e visualizando o cardápio do sistema.
 
 #### Fluxo principal:
 
@@ -91,4 +94,5 @@ O produto será um sistema web para gestão de pedidos de um carrinho de churras
 
 ## Diagrama de Caso de Uso UML
 
-<img width="804" alt="image" src="https://github.com/user-attachments/assets/b573ab17-b290-4cfc-bc49-83d255eaaae6">
+![image](https://github.com/user-attachments/assets/bd0b9a90-cd09-4731-8385-03c82dfd960b)
+
