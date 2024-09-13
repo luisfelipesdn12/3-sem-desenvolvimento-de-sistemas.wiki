@@ -75,7 +75,7 @@ Sinaliza a conclusão do serviço
 
 ## Telas - Vendedor
 
-### Tela inicial:
+### Tela inicial (Configurações do Vendedor):
 Permite a visualização das configurações gerais do vendedor (visualizar pedido, configuração do cardápio e relatório de vendas)
 
 ![image](https://github.com/user-attachments/assets/3effb92b-29e4-4b49-a04d-064625713c37)
