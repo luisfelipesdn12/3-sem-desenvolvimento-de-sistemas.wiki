@@ -15,18 +15,22 @@ A modelagem foi realizada através da modificação de um modelo existente de E-
 
 ## Tela de Inscrição:
 Onde ocorre o primeiro acesso do cliente, com os principais elementos como os campos de entrada dos dados pessoais do cliente
+
 ![image](https://github.com/user-attachments/assets/de5a6ab4-5863-45ca-91f5-314bc6029167)
 
 ## Tela de Login:
 Onde o usuário loga em sua conta já criada anteriormente, tendo como principais elementos os campos de entrada e autenticação da senha
+
 ![image](https://github.com/user-attachments/assets/db4fd7ed-70f0-45cc-a42a-0c5b2ca47b9a)
 
 ## Tela do Perfil
 Local onde o usuário acessa os dados pessoais inseridos anteriormente em sua inscrição
+
 ![image](https://github.com/user-attachments/assets/e2c4df5c-b950-4baf-85bb-cb43e959e043)
 
 ## Tela Menu
 Permite a visualização do cardápio, tendo como principal elemento a visualização e separação dos tipos de comida e suas variadas opções
+
 ![image](https://github.com/user-attachments/assets/57da53af-039c-40f1-94bf-1b979c0bd64b)
 ![image](https://github.com/user-attachments/assets/5efdd991-664f-49cb-a742-2bc736eee0f4)
 ![image](https://github.com/user-attachments/assets/356e8019-380c-413f-82a4-6e8739deb316)
@@ -46,12 +50,15 @@ Permite a escolha do meio de pagamento, com o valor total e bandeiras de cartão
 ![image](https://github.com/user-attachments/assets/61516ce9-de2f-444e-bafa-ececcd1e56ba)
 
 ## Tela Confirmação do Pagamento
+
 ![image](https://github.com/user-attachments/assets/854cf989-bce3-4ce3-8c5f-509f36405a40)
 
 Confirmação do pagamento via PIX
+
 ![image](https://github.com/user-attachments/assets/e874e969-d345-4c21-997c-3a4c3f897e4a)
 
 Confirmação do pagamento via cartão
+
 ![image](https://github.com/user-attachments/assets/855f2e29-0286-4e98-84fc-5f00a1e99b07)
 
 ## Tela Rastreio
@@ -60,10 +67,12 @@ Permite a visualização do número do pedido, e orientação e alerta de quando
 ![image](https://github.com/user-attachments/assets/df9f871b-a9fb-4683-a084-1e4ffa0e5b27)
 
 Pronto para Retirada
+
 ![image](https://github.com/user-attachments/assets/a65e7180-4056-4023-81e8-418cf42b6380)
 
 ## Tela de Finalização do Pedido
 Sinaliza a conclusão do serviço
+
 ![image](https://github.com/user-attachments/assets/cb022e5d-4e50-4298-8d99-bc51c6e1f293)
 
 # Imagens das telas -- Vendedor
