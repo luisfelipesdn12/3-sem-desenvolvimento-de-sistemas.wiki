@@ -32,7 +32,9 @@ Local onde o usuário acessa os dados pessoais inseridos anteriormente em sua in
 Permite a visualização do cardápio, tendo como principal elemento a visualização e separação dos tipos de comida e suas variadas opções
 
 ![image](https://github.com/user-attachments/assets/57da53af-039c-40f1-94bf-1b979c0bd64b)
+
 ![image](https://github.com/user-attachments/assets/5efdd991-664f-49cb-a742-2bc736eee0f4)
+
 ![image](https://github.com/user-attachments/assets/356e8019-380c-413f-82a4-6e8739deb316)
 
 ### Tela Pedido:
