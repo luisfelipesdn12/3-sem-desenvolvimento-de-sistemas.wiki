@@ -11,7 +11,7 @@ A modelagem foi realizada através da modificação de um modelo existente de E-
 ### Link de acesso ao figma
 [Figma](https://www.figma.com/proto/4gYSxrNGKGTtZExPWBH77u/FIGMA-DESENVOLVIMENTO-DE-SISTEMAS?node-id=3-1345&node-type=canvas&t=dLj3DHTin7v79INM-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1)
 
-## Imagens das telas -- Cliente
+## Telas - Cliente
 
 ### Tela de Inscrição:
 Onde ocorre o primeiro acesso do cliente, com os principais elementos como os campos de entrada dos dados pessoais do cliente
@@ -53,11 +53,11 @@ Permite a escolha do meio de pagamento, com o valor total e bandeiras de cartão
 
 ![image](https://github.com/user-attachments/assets/854cf989-bce3-4ce3-8c5f-509f36405a40)
 
-Confirmação do pagamento via PIX
+####Confirmação do pagamento via PIX
 
 ![image](https://github.com/user-attachments/assets/e874e969-d345-4c21-997c-3a4c3f897e4a)
 
-Confirmação do pagamento via cartão
+####Confirmação do pagamento via cartão
 
 ![image](https://github.com/user-attachments/assets/855f2e29-0286-4e98-84fc-5f00a1e99b07)
 
@@ -66,7 +66,7 @@ Permite a visualização do número do pedido, e orientação e alerta de quando
 
 ![image](https://github.com/user-attachments/assets/df9f871b-a9fb-4683-a084-1e4ffa0e5b27)
 
-Pronto para Retirada
+####Pronto para Retirada
 
 ![image](https://github.com/user-attachments/assets/a65e7180-4056-4023-81e8-418cf42b6380)
 
@@ -75,7 +75,7 @@ Sinaliza a conclusão do serviço
 
 ![image](https://github.com/user-attachments/assets/cb022e5d-4e50-4298-8d99-bc51c6e1f293)
 
-## Imagens das telas -- Vendedor
+## Telas - Vendedor
 
 ### Tela inicial
 Permite a visualização das configurações gerais do vendedor (visualizar pedido, configuração do cardápio e relatório de vendas)
