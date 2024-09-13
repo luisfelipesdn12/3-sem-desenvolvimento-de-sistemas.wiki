@@ -14,12 +14,12 @@ A modelagem foi realizada através da modificação de um modelo existente de E-
 ## Telas - Cliente
 
 ### Tela de Inscrição:
-Onde ocorre o primeiro acesso do cliente, com os principais elementos como os campos de entrada dos dados pessoais do cliente
+Onde ocorre o primeiro acesso do cliente, com os principais elementos sendo os campos de entrada dos dados pessoais
 
 ![image](https://github.com/user-attachments/assets/de5a6ab4-5863-45ca-91f5-314bc6029167)
 
 ### Tela de Login:
-Onde o usuário loga em sua conta já criada anteriormente, tendo como principais elementos os campos de entrada e autenticação da senha
+Onde o usuário loga em sua conta criada anteriormente, tendo como principais elementos os campos de entrada e autenticação da senha
 
 ![image](https://github.com/user-attachments/assets/db4fd7ed-70f0-45cc-a42a-0c5b2ca47b9a)
 
@@ -36,11 +36,11 @@ Permite a visualização do cardápio, tendo como principal elemento a visualiza
 ![image](https://github.com/user-attachments/assets/356e8019-380c-413f-82a4-6e8739deb316)
 
 ### Tela Pedido
-Local onde é possível visualizar a comida selecionada e quantidade, atribuindo inserir ou excluir a quantidade desejada
+Local onde é possível visualizar a comida selecionada e quantidade, proporcionando a ação de inserir ou excluir a quantidade desejada
 
 ![image](https://github.com/user-attachments/assets/cadc962c-de30-4974-bb94-3607d42e995e)
 
-Para garantir que o pedido final tenha a comida e quantidade desejada pelo cliente, a tela abaixo permite a visualização final antes do pagamento
+Para garantir que o pedido final tenha o tipo de comida e quantidade desejada correta, a tela abaixo permite a visualização final antes do pagamento
 
 ![image](https://github.com/user-attachments/assets/289cfa94-5b69-4e90-9e98-2a8a905f41fb)
 
@@ -49,24 +49,20 @@ Permite a escolha do meio de pagamento, com o valor total e bandeiras de cartão
 
 ![image](https://github.com/user-attachments/assets/61516ce9-de2f-444e-bafa-ececcd1e56ba)
 
-### Tela Confirmação do Pagamento
-
-![image](https://github.com/user-attachments/assets/854cf989-bce3-4ce3-8c5f-509f36405a40)
-
-####Confirmação do pagamento via PIX
+###Confirmação do pagamento via PIX
 
 ![image](https://github.com/user-attachments/assets/e874e969-d345-4c21-997c-3a4c3f897e4a)
 
-####Confirmação do pagamento via cartão
+Confirmação do pagamento via cartão
 
 ![image](https://github.com/user-attachments/assets/855f2e29-0286-4e98-84fc-5f00a1e99b07)
 
 ### Tela Rastreio
-Permite a visualização do número do pedido, e orientação e alerta de quando o pedido estiver pronto para retirada
+Permite a visualização do número do pedido, orientação e sinalização do momento pronto para retirada
 
 ![image](https://github.com/user-attachments/assets/df9f871b-a9fb-4683-a084-1e4ffa0e5b27)
 
-####Pronto para Retirada
+Pronto para Retirada
 
 ![image](https://github.com/user-attachments/assets/a65e7180-4056-4023-81e8-418cf42b6380)
 
