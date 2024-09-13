@@ -64,7 +64,7 @@ Permite a visualização do número do pedido, orientação e sinalização do m
 
 ![image](https://github.com/user-attachments/assets/df9f871b-a9fb-4683-a084-1e4ffa0e5b27)
 
-Pronto para Retirada:
+### Pronto para Retirada:
 
 ![image](https://github.com/user-attachments/assets/a65e7180-4056-4023-81e8-418cf42b6380)
 
