@@ -33,13 +33,16 @@ Permite a visualização do cardápio, tendo como principal elemento a visualiza
 
 ## Tela Pedido
 Local onde é possível visualizar a comida selecionada e quantidade, atribuindo inserir ou excluir a quantidade desejada
+
 ![image](https://github.com/user-attachments/assets/cadc962c-de30-4974-bb94-3607d42e995e)
 
 Para garantir que o pedido final tenha a comida e quantidade desejada pelo cliente, a tela abaixo permite a visualização final antes do pagamento
+
 ![image](https://github.com/user-attachments/assets/289cfa94-5b69-4e90-9e98-2a8a905f41fb)
 
 ## Tela Meios de Pagamento
 Permite a escolha do meio de pagamento, com o valor total e bandeiras de cartão em destaque
+
 ![image](https://github.com/user-attachments/assets/61516ce9-de2f-444e-bafa-ececcd1e56ba)
 
 ## Tela Confirmação do Pagamento
@@ -53,6 +56,7 @@ Confirmação do pagamento via cartão
 
 ## Tela Rastreio
 Permite a visualização do número do pedido, e orientação e alerta de quando o pedido estiver pronto para retirada
+
 ![image](https://github.com/user-attachments/assets/df9f871b-a9fb-4683-a084-1e4ffa0e5b27)
 
 Pronto para Retirada
@@ -66,17 +70,21 @@ Sinaliza a conclusão do serviço
 
 ## Tela inicial
 Permite a visualização das configurações gerais do vendedor (visualizar pedido, configuração do cardápio e relatório de vendas)
+
 ![image](https://github.com/user-attachments/assets/3effb92b-29e4-4b49-a04d-064625713c37)
 
 ## Tela de Visualização dos pedidos
 Permite o vendedor visualizar todos os pedidos realizados pelos seus clientes, com informações do número do pedido, e status
+
 ![image](https://github.com/user-attachments/assets/079d8bf7-5b89-4766-bb7e-891c3b98ae97)
 
 ## Tela de Configuração do Cardápio
 Local onde viabiliza ao vendedor a edição, criação e exclusão de alimentos e seus respectivos códigos
+
 ![image](https://github.com/user-attachments/assets/76b380ad-276e-4aee-a7b2-71cfb2db720b)
 
 ## Tela de Configuração de Vendas
 Viabiliza o controle estatístico de vendas e lucros por data
+
 ![image](https://github.com/user-attachments/assets/1acceef8-9cc8-4014-82bb-f87d00eb0ab4)
 
