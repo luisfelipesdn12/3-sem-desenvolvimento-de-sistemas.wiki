@@ -39,7 +39,7 @@ Do lado do vendedor, o sistema oferece funcionalidades para cadastrar produtos, 
 
 - Acessibilidade: Se o funcionário precisar usar o aplicativo enquanto prepara os espetinhos, a usabilidade móvel deve ser eficaz. Um design responsivo, que funcione bem em modelos diferentes de celulares;
 
-- Facilidade de Treinamento: Como há apenas um funcionário, o tempo para aprender a usar o aplicativo deve ser mínimo. O sistema precisa ser intuitivo o suficiente para que qualquer pessoa possa entender rapidamente sem a necessidade de longos treinamentos ou manuais complexos;
+- Facilidade de Treinamento: Como há apenas um funcionário, o tempo para aprender a usar o aplicativo deve ser mínimo. O sistema precisa ser intuitivo o suficiente para que qualquer pessoa possa entender rapidamente sem a necessidade de longos treinamentos ou manuais complexos.
 
 Velocidade, facilidade e processamento isento de erros são de importância primordial no processamento de vendas, pois o comprador deseja ir embora rapidamente, senão ele perceberá, de forma menos positiva a experiência de compra (bem como quem está vendendo).
 
