@@ -3,7 +3,7 @@
 ![image](https://github.com/user-attachments/assets/8eac2874-f73a-4fa5-a69f-36fa84a0dbbc)
 
 ## Padrões aplicados
-### Criador: foi usado para assegurar que o Sistema de Pedidos gerência a criação dos objetos diretamente relacionados ao pedido e pagamento, garantindo que o fluxo de informações esteja centralizado.
+Criador: foi usado para assegurar que o Sistema de Pedidos gerência a criação dos objetos diretamente relacionados ao pedido e pagamento, garantindo que o fluxo de informações esteja centralizado.
 
 Controlador: foi escolhido para que o Sistema de Pedidos gerencie todo o processo do pedido de forma coesa, facilitando a coordenação entre as diferentes etapas do processo.
 
