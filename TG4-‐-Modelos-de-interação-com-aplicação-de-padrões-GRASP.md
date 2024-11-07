@@ -1,7 +1,6 @@
 # Diagrama de Sequência
 
-![image](https://github.com/user-attachments/assets/08ec05eb-e7a0-4009-92e4-2d7e986cb7dd)
-
+![image](https://github.com/user-attachments/assets/8eac2874-f73a-4fa5-a69f-36fa84a0dbbc)
 
 ## Padrões aplicados
 ### Criador: foi usado para assegurar que o Sistema de Pedidos gerência a criação dos objetos diretamente relacionados ao pedido e pagamento, garantindo que o fluxo de informações esteja centralizado.
