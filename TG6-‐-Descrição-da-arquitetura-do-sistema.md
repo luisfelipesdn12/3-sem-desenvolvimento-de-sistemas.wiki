@@ -1,6 +1,6 @@
 # Descrição dos Módulos da Arquitetura de Microsserviços
 
-<img width="2060" alt="Arquitetura de Microsserviços" src="https://github.com/user-attachments/assets/0b24c47c-edf0-431d-b226-3fe2111fe687">
+<img width="2060" alt="Arquitetura de Microsserviços" src="https://github.com/user-attachments/assets/2e095e0a-763e-481f-b42b-34619ff55f6e">
 
 ## Camada de Apresentação
 
